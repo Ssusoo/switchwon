@@ -1,0 +1,3 @@
+rootProject.name = 'switchwon'
+include 'api'
+include 'core'
